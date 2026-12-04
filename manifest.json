@@ -6484,7 +6484,7 @@
       "checksum": "940dff53b51d664e52e90e4349a97eaa"
     },
     ".Rprofile": {
-      "checksum": "b49141723bdf2a2a4e61eeeea7de9514"
+      "checksum": "fa9d9215058020507f24c809ec603853"
     },
     "attendance-dashboard-private.yml": {
       "checksum": "f5e1431916b396f4071091b7aa14e5e7"
@@ -6613,10 +6613,10 @@
       "checksum": "12e9b09de5275bdc13bde6ae5a82f8b1"
     },
     "tests/testthat/_snaps/UI_tests/001.json": {
-      "checksum": "0b2b7eb9b986c9c20b7babcdc527fb24"
+      "checksum": "43a51e9f3f57d7764a3cc95a4b4e21a3"
     },
     "tests/testthat/_snaps/UI_tests/001_.png": {
-      "checksum": "c6fef819b0cb20042df548fee311cf4f"
+      "checksum": "c7796a13ce5ce17d83474a3f9a5433fc"
     },
     "tests/testthat/_snaps/UI_tests/002.json": {
       "checksum": "5aa2b9475ef4190bfe0dfde25bf9ff15"
@@ -6625,76 +6625,76 @@
       "checksum": "8a355a6cc82a2763f45b739f0abe0426"
     },
     "tests/testthat/_snaps/UI_tests/003.json": {
-      "checksum": "fc4b75ce735a650eed4a91075abd7bdd"
+      "checksum": "ea394ea62715b2536bf20e8a85004320"
     },
     "tests/testthat/_snaps/UI_tests/003_.png": {
-      "checksum": "31822651133a96eaa86f2a2c27a7c512"
+      "checksum": "61bb96e3f308b1366cbaa64dd7a26b25"
     },
     "tests/testthat/_snaps/UI_tests/004.json": {
-      "checksum": "e6a4a24d26f8f817850f1960fd834365"
+      "checksum": "3f5a67d76806b5f4a5f10842696a2ac8"
     },
     "tests/testthat/_snaps/UI_tests/004_.png": {
-      "checksum": "719145582f37b02e09844aec4aa84354"
+      "checksum": "c8ad313a21006cecd518b2ac01ad19c4"
     },
     "tests/testthat/_snaps/UI_tests/005.json": {
-      "checksum": "9ab9e7acf8bb9ddc791f199051eeac8a"
+      "checksum": "47c529e2674998ccdd1dcdeeaf862862"
     },
     "tests/testthat/_snaps/UI_tests/005_.png": {
-      "checksum": "cfce5e103a96c71609bc8d8869dde7c9"
+      "checksum": "30a7b902519e5f2755d55a63f8e79d09"
     },
     "tests/testthat/_snaps/UI_tests/006.json": {
       "checksum": "898b0e4f7fb62637267a7bbe55c79e4c"
     },
     "tests/testthat/_snaps/UI_tests/006_.png": {
-      "checksum": "216384454b72e9987013adbd1cc32dc9"
+      "checksum": "607bf58ee347a438ce219d45ae56e955"
     },
     "tests/testthat/_snaps/UI_tests/007.json": {
       "checksum": "6d47c03410289e95407eb7157d5e3f8e"
     },
     "tests/testthat/_snaps/UI_tests/007_.png": {
-      "checksum": "6b8152126471b4452b470dbe4d3f1a90"
+      "checksum": "bffa1aa5eba3906e1f7b746328665e10"
     },
     "tests/testthat/_snaps/UI_tests/008.json": {
       "checksum": "49755264f21961503ef387fccd65a745"
     },
     "tests/testthat/_snaps/UI_tests/008_.png": {
-      "checksum": "4643c3e0a58152b914c27e575463b245"
+      "checksum": "8ff978038e6e642427ea14e12569688c"
     },
     "tests/testthat/_snaps/UI_tests/009.json": {
       "checksum": "3345533b1826289ea5f4aa668768c8d5"
     },
     "tests/testthat/_snaps/UI_tests/009_.png": {
-      "checksum": "bfac25bd1c5c04b1c4826127f240d35d"
+      "checksum": "1f7c572f115baaa89e6872a0d7f0a60a"
     },
     "tests/testthat/_snaps/UI_tests/010.json": {
       "checksum": "382262baf3b84c9fe6abd7c527e19995"
     },
     "tests/testthat/_snaps/UI_tests/010_.png": {
-      "checksum": "82fdbba1097da5a9762d5010670d36ef"
+      "checksum": "19d478fb7605814e8e6d30108c2ca893"
     },
     "tests/testthat/_snaps/UI_tests/011.json": {
       "checksum": "83cc45be69b9772b329e5304e2045b57"
     },
     "tests/testthat/_snaps/UI_tests/011_.png": {
-      "checksum": "a1ce5ed1caa80e40d77b3f1e9a475760"
+      "checksum": "23bd303c207876a0fed77823aafd760d"
     },
     "tests/testthat/_snaps/UI_tests/012.json": {
       "checksum": "a06e8a69a5bc1d970b50f1abaa62286f"
     },
     "tests/testthat/_snaps/UI_tests/012_.png": {
-      "checksum": "0cfba90cf8de5838e6aa92bc0410bb69"
+      "checksum": "5082293d29f49ccdcf3077eea8173274"
     },
     "tests/testthat/_snaps/UI_tests/013.json": {
       "checksum": "e8dd79eec3ddcc235a5f69a2d4220778"
     },
     "tests/testthat/_snaps/UI_tests/013_.png": {
-      "checksum": "1ce89a559a81d17f9c8a9bc6979169ca"
+      "checksum": "0bd962c5203e3868803081772f55d8f9"
     },
     "tests/testthat/_snaps/UI_tests/014.json": {
       "checksum": "d2c1c7306f51fde4c8bf2691f6db1204"
     },
     "tests/testthat/_snaps/UI_tests/014_.png": {
-      "checksum": "a5575c3cb0a8e0b95f1c591083770729"
+      "checksum": "9b53b8504bd5211ec6b57eb5be637b92"
     },
     "tests/testthat/setup-shinytest2.R": {
       "checksum": "d3e71278de0398bd2acaa6e00ad59114"
